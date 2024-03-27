@@ -27,8 +27,8 @@ i.e.
 fmt.Sprintf("%s:%s", hostServer, database)
 ```
 
-Database is an interface defined in [dbConnection](../dbConnection.go).
-Any database connection type should implement this interface or it will not be able to be stored in the hash map.
+Database is an interface defined in [dbConnection](https://github.com/StevenAlexanderJohnson/dbAdmin/blob/main/dbConnection.go).
+Any database connection type should implement this interface, or it will not be able to be stored in the hash map.
 
 For this project, do not embed the interface within the struct that should fulfil it.
 Let the compiler ensure that the structs are correct.
@@ -36,7 +36,7 @@ See [Code Standards](Home.md).
 
 ## Query Results
 
-The result of queries should be returned within the [QueryResult](../dbConnection.go) struct.
+The result of queries should be returned within the [QueryResult](https://github.com/StevenAlexanderJohnson/dbAdmin/blob/main/dbConnection.go) struct.
 It takes another struct to define the shape of the data returned.
 
 ```go
@@ -52,6 +52,6 @@ In the case of a fail, ```Data``` should be ```nil```.
 
 ## Query Data Result Types
 
-All query return types should be included as a constraint within the [DataResult](../dbConnection.go) interface.
+All query return types should be included as a constraint within the [DataResult](https://github.com/StevenAlexanderJohnson/dbAdmin/blob/main/dbConnection.go) interface.
 This ensures that we intend for a struct to be used as a return type.
 If the struct is not included within DataResult, then the compiler will throw an error.
