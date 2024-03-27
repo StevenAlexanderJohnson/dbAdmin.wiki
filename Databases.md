@@ -32,7 +32,7 @@ Any database connection type should implement this interface, or it will not be 
 
 For this project, do not embed the interface within the struct that should fulfil it.
 Let the compiler ensure that the structs are correct.
-See [Code Standards](Home.md).
+See [Code Standards](https://github.com/stevenalexanderjohnson/dbadmin/wiki/home).
 
 ## Query Results
 
